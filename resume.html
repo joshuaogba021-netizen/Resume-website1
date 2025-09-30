@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshua Ogba - Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* bg-gray-900 */
+            color: #d1d5db; /* text-gray-300 */
+        }
+        .section {
+            scroll-margin-top: 64px;
+        }
+        .glass-effect {
+            background: rgba(31, 41, 55, 0.5); /* bg-gray-800 with opacity */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header id="header" class="glass-effect fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">John Doe</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="w-6 h-6 text-white"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 hover:text-cyan-400">About</a>
+            <a href="#experience" class="block py-2 hover:text-cyan-400">Experience</a>
+            <a href="#projects" class="block py-2 hover:text-cyan-400">Projects</a>
+            <a href="#skills" class="block py-2 hover:text-cyan-400">Skills</a>
+            <a href="#contact" class="block py-2 hover:text-cyan-400">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-24 md:pt-32">
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[80vh] flex items-center">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">Hi, Joshua Ogba</h1>
+                <h2 class="text-2xl md:text-3xl font-semibold text-cyan-400 mt-2">Building Digital Experiences</h2>
+                <p class="mt-6 text-lg text-gray-400">
+                    I'm a passionate software engineer based in Port Harcourt, specializing in creating high-quality websites and applications. I focus on building accessible, user-friendly, and performant digital products.
+                </p>
+                <div class="mt-8 flex gap-4 items-center">
+                    <a href="#contact" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-6 rounded-lg transition-transform transform hover:scale-105">Get In Touch</a>
+                    <a href="https://github.com/your-username" target="_blank" class="text-gray-300 hover:text-white"><i data-lucide="github" class="w-8 h-8"></i></a>
+                    <a href="https://linkedin.com/in/your-username" target="_blank" class="text-gray-300 hover:text-white"><i data-lucide="linkedin" class="w-8 h-8"></i></a>
+                    <a href="https://twitter.com/your-username" target="_blank" class="text-gray-300 hover:text-white"><i data-lucide="twitter" class="w-8 h-8"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/3">
+                    <img src="https://placehold.co/400x400/1F2937/FFFFFF?text=JD" alt="John Doe" class="rounded-full shadow-lg mx-auto border-4 border-gray-700">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-lg mb-4">
+                        Hello! I'm Joshua, a software engineer with a knack for turning complex problems into elegant, simple solutions. My journey into tech started with a fascination for how things work, which quickly evolved into a passion for coding and building applications that make a difference.
+                    </p>
+                    <p class="text-lg mb-4">
+                        With over 5 years of experience in the industry, I have honed my skills in front-end and back-end development, working with various technologies to deliver robust and scalable products. I thrive in collaborative environments and am always eager to learn and adapt to new challenges.
+                    </p>
+                    <p class="text-lg">
+                        When I'm not coding, you can find me exploring the local food scene in Port Harcourt, reading sci-fi novels, or contributing to open-source projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">Work Experience</h2>
+            <div class="relative border-l-2 border-cyan-500 pl-10">
+                <!-- Experience Item 1 -->
+                <div class="mb-12">
+                    <div class="absolute -left-3.5 mt-1.5 w-6 h-6 bg-cyan-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">Jan 2022 - Present</p>
+                    <h3 class="text-xl font-semibold text-white mt-1">Senior Software Engineer, TechCorp Inc.</h3>
+                    <p class="text-gray-500">Port Harcourt, Nigeria</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                        <li>Lead the development of a new client-facing dashboard using React and Node.js, improving user engagement by 25%.</li>
+                        <li>Mentor junior developers, conduct code reviews, and establish best practices for the engineering team.</li>
+                        <li>Architect and implement a microservices-based infrastructure on AWS, enhancing system scalability and reliability.</li>
+                    </ul>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="mb-12">
+                     <div class="absolute -left-3.5 mt-1.5 w-6 h-6 bg-cyan-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">Jun 2019 - Dec 2021</p>
+                    <h3 class="text-xl font-semibold text-white mt-1">Full-Stack Developer, Web Innovators</h3>
+                    <p class="text-gray-500">Lagos, Nigeria</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                        <li>Developed and maintained full-stack web applications for various clients using Vue.js, Django, and PostgreSQL.</li>
+                        <li>Collaborated with designers and product managers to translate requirements into technical specifications.</li>
+                        <li>Improved application performance by 30% through code optimization and database query tuning.</li>
+                    </ul>
+                </div>
+                 <!-- Experience Item 3 -->
+                <div>
+                     <div class="absolute -left-3.5 mt-1.5 w-6 h-6 bg-cyan-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">May 2018 - May 2019</p>
+                    <h3 class="text-xl font-semibold text-white mt-1">Junior Developer, Digital Solutions</h3>
+                    <p class="text-gray-500">Abuja, Nigeria</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-300 space-y-2">
+                        <li>Assisted in the development of responsive websites using HTML, CSS, and JavaScript.</li>
+                        <li>Worked on bug fixes and feature enhancements for existing projects.</li>
+                        <li>Gained experience with version control systems like Git and agile development methodologies.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/38BDF8?text=Project+One" alt="Project One" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-400 mb-4">A full-featured e-commerce site with product listings, cart functionality, and a Stripe payment gateway.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">React</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Node.js</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">MongoDB</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="github" class="w-4 h-4"></i> Code</a>
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="external-link" class="w-4 h-4"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/38BDF8?text=Project+Two" alt="Project Two" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Real-Time Chat App</h3>
+                        <p class="text-gray-400 mb-4">A web-based chat application using WebSockets for instant messaging between multiple users.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Vue.js</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Firebase</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Socket.IO</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="github" class="w-4 h-4"></i> Code</a>
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="external-link" class="w-4 h-4"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/38BDF8?text=Project+Three" alt="Project Three" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Task Management API</h3>
+                        <p class="text-gray-400 mb-4">A RESTful API for a task management application with user authentication and CRUD operations.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Python</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">Django</span>
+                            <span class="bg-gray-700 text-xs font-semibold px-2.5 py-1 rounded-full">PostgreSQL</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="github" class="w-4 h-4"></i> Code</a>
+                            <a href="#" class="text-cyan-400 hover:text-cyan-300 flex items-center gap-1"><i data-lucide="external-link" class="w-4 h-4"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">Technical Skills</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">JavaScript (ES6+)</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">TypeScript</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Python</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">HTML5 & CSS3</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">React</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Vue.js</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Node.js</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Django</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Express</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">PostgreSQL</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">MongoDB</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Docker</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">AWS</span>
+                    <span class="bg-gray-800 text-white text-lg font-medium px-4 py-2 rounded-lg">Git & GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-4">Get In Touch</h2>
+            <p class="text-center text-lg text-gray-400 mb-12 max-w-2xl mx-auto">I'm currently open to new opportunities and collaborations. Feel free to send me a message, and I'll get back to you as soon as possible!</p>
+            <div class="text-center">
+                <div id="email-container" class="relative inline-block">
+                    <span id="email" class="text-xl md:text-2xl font-semibold text-cyan-400">Joshuaogb021@gmail.com</span>
+                    <button id="copy-button" class="absolute -right-10 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white" title="Copy to clipboard">
+                        <i data-lucide="copy" class="w-5 h-5"></i>
+                    </button>
+                    <span id="copy-feedback" class="absolute -right-24 top-1/2 -translate-y-1/2 text-sm bg-green-500 text-white px-2 py-1 rounded-md opacity-0 transition-opacity">Copied!</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <div class="flex justify-center gap-6 mb-6">
+                 <a href="https://github.com/your-username" target="_blank" class="hover:text-white"><i data-lucide="github" class="w-6 h-6"></i></a>
+                 <a href="https://linkedin.com/in/your-username" target="_blank" class="hover:text-white"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                 <a href="https://twitter.com/your-username" target="_blank" class="hover:text-white"><i data-lucide="twitter" class="w-6 h-6"></i></a>
+            </div>
+            <p>&copy; 2025 John Doe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+
+        // Email copy functionality
+        const copyButton = document.getElementById('copy-button');
+        const emailSpan = document.getElementById('email');
+        const copyFeedback = document.getElementById('copy-feedback');
+
+        copyButton.addEventListener('click', () => {
+            const emailText = emailSpan.textContent;
+
+            // A workaround for clipboard API in secure contexts
+            const textArea = document.createElement('textarea');
+            textArea.value = emailText;
+            document.body.appendChild(textArea);
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                showCopyFeedback();
+            } catch (err) {
+                console.error('Failed to copy text: ', err);
+            }
+            document.body.removeChild(textArea);
+        });
+
+        function showCopyFeedback() {
+            copyFeedback.style.opacity = '1';
+            setTimeout(() => {
+                copyFeedback.style.opacity = '0';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
